@@ -1,0 +1,49 @@
+# Compiled class file
+# ========================
+# Java / Eclipse / Tomcat
+# ========================
+
+# Compiled files
+*.class
+
+# Logs
+*.log
+ 
+# Package files
+*.jar
+*.war
+*.ear
+
+# Build folders
+target/
+bin/
+build/
+
+# ========================
+# Eclipse files
+# ========================
+.settings/
+.project
+.classpath
+
+# ========================
+# OS files
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# Database config (IMPORTANT)
+# ========================
+db.properties
+
+# ========================
+# Node (if any frontend added later)
+# ========================
+node_modules/
+
+# ========================
+# IDEs
+# ========================
+.idea/
+.vscode/
