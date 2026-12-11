@@ -60,7 +60,7 @@ src/
 
 ## 👨‍💻 Author
 
-**Sunil**
+**Shadik**
 
 ---
 
